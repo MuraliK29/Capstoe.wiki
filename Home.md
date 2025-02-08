@@ -1,5 +1,9 @@
-# Telehealth Monitoring - Pace University Capstone Project
-<img src= "https://github.com/user-attachments/assets/33f77824-72f5-4e61-b638-5b66405364d5" width = "200">
+# USpark - Pace University Capstone Project
+<img src= "https://github.com/user-attachments/assets/33f77824-72f5-4e61-b638-5b66405364d5" alt="Uspark.logo.jpg" width = "200"><br>
+
+Live Website: <a href="Uspark.com" alt="Uspark.com">Coming soon..<br>
+
+Team Email:  <a href="teamuspark@gmail.com" alt="teamuspark@gmail.com"> TeamUspark@gmail.com <br>
 
 # Project Description
 A robust approach to ease the process of health care and management with just one click!
