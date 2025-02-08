@@ -2,7 +2,9 @@
 <img src= "https://github.com/user-attachments/assets/33f77824-72f5-4e61-b638-5b66405364d5" width = "200">
 
 # Project Description
------------Project Desc here----------------
+A robust approach to ease the process of health care and management with just one click!
+“Uspark” is an Intelligent full stack application incorporated with machine learning that is an ultimate go-to point for the users/patients for all their healthcare related issues. Uspark allows users to schedule appointments in a hassle free manner. These appointments can be virtual or in-person using “Uheal” a smart chatbot in the application that diagnoses the patient condition with the help of few questions. Uspark stores all the assessment details of the patient for futher usage. 
+Doctors can use Uspark as their personal virtual assistant that helps them in their work for managing appointments and patients records. It provides doctors with “Useg” a well trained ML algorithm that precisely processes bio-medical images that produces a output (heat maps, segmented output)  that can be utilized by doctors in their diagnosis.
 
 # Team Members
 
@@ -12,20 +14,13 @@
 
 # Languages and Tools
 ## Programming Languages and Frameworks
-
-| <img src ="https://github.com/user-attachments/assets/bfa74f38-0c72-43a9-bed8-8396a34dce1d" width ="200"> <br>**ReactJS** | <img src ="https://github.com/user-attachments/assets/89fad3d2-4ca4-4f77-9228-881ab1624de2" width ="200"> <br>**Redux**| <img src="https://github.com/user-attachments/assets/faf59786-2739-4979-843c-0e78efd4caf0" width="200"> <br> **Tailwind CSS**  | <img src="https://github.com/user-attachments/assets/814db44a-5f9a-4f86-8bac-95674875ec35" width="200"> <br> **AXIOS**
-|---|---|---|---|
-
-## Technologies Used
-
-| **ReactJs** | **Redux** | **Tailwind CSS** | **Axios** | **WebSockets** |
-|-------------|-----------|------------------|-----------|----------------|
-| ![ReactJs](https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg) | ![Redux](https://upload.wikimedia.org/wikipedia/commons/4/49/Redux.png) | ![Tailwind CSS](https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg) | ![Axios](https://axios-http.com/assets/logo.svg) | ![WebSockets](https://upload.wikimedia.org/wikipedia/commons/1/17/WebSocket_Logo.png) |
-| ReactJs     | Redux     | Tailwind CSS     | Axios     | WebSockets     |
-
-
-
-
-
-
+### Frontend
+| <img src ="https://github.com/user-attachments/assets/bfa74f38-0c72-43a9-bed8-8396a34dce1d" width ="100"> <br>**ReactJS** | <img src ="https://github.com/user-attachments/assets/89fad3d2-4ca4-4f77-9228-881ab1624de2" width ="100"> <br>**Redux**| <img src="https://github.com/user-attachments/assets/faf59786-2739-4979-843c-0e78efd4caf0" width="100"> <br> **Tailwind CSS**  | <img src="https://github.com/user-attachments/assets/814db44a-5f9a-4f86-8bac-95674875ec35" width="100"> <br> **AXIOS**| <img src="https://github.com/user-attachments/assets/ce46ab0a-5fd7-4af2-9bfb-7a2b8a5a56c7" width="100"> <br> **Websockets**|
+|---|---|---|---|---|
+### Backend
+| <img src ="https://github.com/user-attachments/assets/973b7dc2-9ab8-4a68-a93d-b061b9e7e13c" width ="100"> <br>**NodeJS** | <img src ="https://github.com/user-attachments/assets/bc3de776-008c-4eba-8ce3-29ab2f794997" width ="100"> <br>**ExpressJS**|
+|---|---|
+### Database
+| <img src ="https://github.com/user-attachments/assets/ba9f1595-e891-4112-93e0-d04fdbcd9a46" width ="100"> <br>**MongoDB** | <img src ="https://github.com/user-attachments/assets/dd2e190a-187d-41a8-8f90-82c29d1c682e" width ="100"> <br>**AWS**|
+|---|---|
 
