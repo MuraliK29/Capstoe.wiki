@@ -24,7 +24,18 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Backend
 | <img src ="https://github.com/user-attachments/assets/973b7dc2-9ab8-4a68-a93d-b061b9e7e13c" width ="100"> <br>**NodeJS** | <img src ="https://github.com/user-attachments/assets/bc3de776-008c-4eba-8ce3-29ab2f794997" width ="100"> <br>**ExpressJS**|
 |---|---|
+
+| <img src ="https://github.com/user-attachments/assets/fa813b4d-b6f0-4e95-b73e-c65bedcc0f37" width ="100"> <br>**Python** | <img src ="https://github.com/user-attachments/assets/fd821f87-7d67-48d3-8214-4e30d7b5f6e1" width ="100"> <br>**TensorFLow**| <img src ="https://github.com/user-attachments/assets/ea0485c5-294e-448c-a99f-88333d7a25fa" width ="100"> <br>**PyTorch**| <img src ="https://github.com/user-attachments/assets/71ba65e1-bd3c-4801-81cb-56fdb767e913" width ="100"> <br>**Flask**|
+|---|---|---|---|
+
 ### Database
-| <img src ="https://github.com/user-attachments/assets/ba9f1595-e891-4112-93e0-d04fdbcd9a46" width ="100"> <br>**MongoDB** | <img src ="https://github.com/user-attachments/assets/dd2e190a-187d-41a8-8f90-82c29d1c682e" width ="100"> <br>**AWS**|
+| <img src ="https://github.com/user-attachments/assets/699e7ce4-2726-49c8-a741-1d86e846309e" width ="100"> <br>**MongoDB** | <img src ="https://github.com/user-attachments/assets/dd2e190a-187d-41a8-8f90-82c29d1c682e" width ="100"> <br>**AWS**|
 |---|---|
 
+# Tools
+
+# CS691 Deliverables
+## Presentations (Sprint Reviews)
+### Sprint 0
+1a.
+1b.
